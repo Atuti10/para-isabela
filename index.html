@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Para Isabela, a menina das flores e dos doces 💙🌷🎂</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:linear-gradient(to bottom,#02081d,#061238);
+overflow:hidden;
+font-family:Arial,sans-serif;
+color:white;
+}
+
+.container{
+width:100%;
+height:100vh;
+
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+
+padding:20px;
+text-align:center;
+}
+
+h1{
+opacity:0;
+animation:fadeIn 3s forwards;
+margin-bottom:40px;
+}
+
+.escena{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:50px;
+
+transform:scale(0);
+animation:aparecer 3s forwards;
+animation-delay:1s;
+}
+
+/* FLORES */
+
+.flor{
+position:relative;
+width:120px;
+height:120px;
+}
+
+.petalo{
+position:absolute;
+width:45px;
+height:75px;
+
+background:linear-gradient(
+to top,
+#005eff,
+#6fc8ff
+);
+
+border-radius:50%;
+box-shadow:0 0 15px #4eb8ff;
+}
+
+.p1{left:38px;top:0;}
+.p2{left:70px;top:25px;transform:rotate(70deg);}
+.p3{left:58px;top:65px;transform:rotate(140deg);}
+.p4{left:18px;top:65px;transform:rotate(220deg);}
+.p5{left:0;top:25px;transform:rotate(290deg);}
+
+.centroFlor{
+position:absolute;
+width:35px;
+height:35px;
+
+background:#d9f6ff;
+
+border-radius:50%;
+
+top:42px;
+left:42px;
+
+box-shadow:0 0 20px #ffffff;
+}
+
+/* PASTEL */
+
+.pastel{
+position:relative;
+width:200px;
+height:220px;
+}
+
+.piso3{
+width:80px;
+height:40px;
+background:#79c7ff;
+margin:auto;
+border-radius:12px;
+}
+
+.piso2{
+width:130px;
+height:50px;
+background:#99d8ff;
+margin:auto;
+border-radius:12px;
+margin-top:5px;
+}
+
+.piso1{
+width:180px;
+height:60px;
+background:#b8e5ff;
+margin:auto;
+border-radius:12px;
+margin-top:5px;
+}
+
+.vela{
+width:10px;
+height:30px;
+background:white;
+margin:auto;
+}
+
+.chama{
+width:15px;
+height:15px;
+background:#ffd966;
+border-radius:50%;
+margin:auto;
+
+box-shadow:0 0 20px gold;
+
+animation:piscando 1s infinite;
+}
+
+.decoracao{
+font-size:24px;
+margin-top:10px;
+}
+
+/* MENSAGEM */
+
+.mensagem{
+max-width:700px;
+
+margin-top:50px;
+
+opacity:0;
+
+animation:fadeIn 4s forwards;
+animation-delay:5s;
+
+line-height:1.8;
+font-size:18px;
+}
+
+/* LUCIÉRNAGAS */
+
+.firefly{
+position:absolute;
+
+width:4px;
+height:4px;
+
+background:#fff8aa;
+
+border-radius:50%;
+
+box-shadow:0 0 10px #fff8aa;
+
+animation:subir linear infinite;
+}
+
+/* ANIMAÇÕES */
+
+@keyframes aparecer{
+from{
+transform:scale(0);
+}
+to{
+transform:scale(1);
+}
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+}
+to{
+opacity:1;
+}
+}
+
+@keyframes subir{
+from{
+transform:translateY(100vh);
+}
+to{
+transform:translateY(-100px);
+}
+}
+
+@keyframes piscando{
+0%{
+opacity:1;
+}
+50%{
+opacity:.4;
+}
+100%{
+opacity:1;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Para Isabela, a menina das flores e dos doces 💙🌷🎂</h1>
+
+<div class="escena">
+
+<!-- FLOR IZQUIERDA -->
+
+<div class="flor">
+<div class="petalo p1"></div>
+<div class="petalo p2"></div>
+<div class="petalo p3"></div>
+<div class="petalo p4"></div>
+<div class="petalo p5"></div>
+<div class="centroFlor"></div>
+</div>
+
+<!-- PASTEL -->
+
+<div class="pastel">
+
+<div class="chama"></div>
+<div class="vela"></div>
+
+<div class="piso3"></div>
+<div class="piso2"></div>
+<div class="piso1"></div>
+
+
+</div>
+
+<!-- FLOR DERECHA -->
+
+<div class="flor">
+<div class="petalo p1"></div>
+<div class="petalo p2"></div>
+<div class="petalo p3"></div>
+<div class="petalo p4"></div>
+<div class="petalo p5"></div>
+<div class="centroFlor"></div>
+</div>
+
+</div>
+
+<div class="mensaje">
+
+<p>
+Assim como uma flor azul que floresce sob a luz da noite,
+você tem um jeito especial de tornar tudo mais bonito. ✨
+</p>
+
+<br>
+
+<p>
+Entre flores, doces e sonhos,
+existe uma delicadeza única no seu sorriso
+e na forma como você vê o mundo. 🌸
+</p>
+
+<br>
+
+<p>
+Você transforma ingredientes em felicidade
+e pequenos momentos em lembranças especiais. 🎂💙
+</p>
+
+<br>
+
+<p>
+Que nunca lhe faltem motivos para criar,
+sorrir e florescer. 🌷
+</p>
+
+<br>
+
+<p>
+Com carinho,<br>
+Andrés 💙
+</p>
+
+</div>
+
+</div>
+
+<script>
+
+for(let i=0;i<60;i++){
+
+let f=document.createElement("div");
+
+f.className="firefly";
+
+f.style.left=Math.random()*100+"vw";
+
+f.style.animationDuration=
+(5+Math.random()*10)+"s";
+
+document.body.appendChild(f);
+
+}
+
+</script>
+
+</body>
+</html>
